@@ -6,7 +6,7 @@ I’m a Data Science graduate and MCA professional building practical solutions 
 
 Currently, I work as a **Global Trade Content Analyst at Thomson Reuters**, where my work includes trade and compliance content monitoring, data workflows, and Python/AI-assisted automation.
 
-🎓 **BSc Data Science** · **MCA**  
+🎓 **BSc Data Science** · **Master of Computer Applications (MCA), Annamacharya Institute of Science and Technology, Hyderabad (2026)**  
 📍 Hyderabad, India
 
 ---
